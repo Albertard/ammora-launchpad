@@ -1,5 +1,7 @@
 // Local JSON-file database (data/db.json). DEMO only: deterministic seed,
 // idempotent re-seed, preserves user drafts/settings across restarts.
+// On read-only filesystems (e.g. Vercel serverless) writes fall back to an
+// in-memory store so requests never crash (see saveDb).
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { DEMO_TOKENS, tradesFor, type DemoToken } from "./demo-data";
@@ -41,6 +43,12 @@ export interface Db {
 
 const DB_PATH = join(process.cwd(), "data", "db.json");
 
+// In-memory fallback for read-only filesystems (e.g. Vercel serverless).
+// saveDb() always updates this first; loadDb() prefers it over the file,
+// so mutations survive across requests inside one warm instance even when
+// the file can never be written.
+let memoryDb: Db | null = null;
+
 export function seedDb(): Db {
   const tokens = DEMO_TOKENS.map((t) => ({
     ...t,
@@ -72,6 +80,7 @@ export function seedDb(): Db {
 }
 
 export function loadDb(): Db {
+  if (memoryDb) return memoryDb;
   if (!existsSync(DB_PATH)) {
     const db = seedDb();
     saveDb(db);
@@ -84,6 +93,7 @@ export function loadDb(): Db {
       saveDb(db);
       return db;
     }
+    memoryDb = parsed;
     return parsed;
   } catch {
     const db = seedDb();
@@ -93,8 +103,16 @@ export function loadDb(): Db {
 }
 
 export function saveDb(db: Db): void {
-  mkdirSync(join(process.cwd(), "data"), { recursive: true });
-  writeFileSync(DB_PATH, JSON.stringify(db, null, 2), "utf8");
+  memoryDb = db;
+  try {
+    mkdirSync(join(process.cwd(), "data"), { recursive: true });
+    writeFileSync(DB_PATH, JSON.stringify(db, null, 2), "utf8");
+  } catch (err) {
+    // Read-only filesystem (e.g. Vercel serverless): keep the DEMO data in
+    // memory only instead of crashing the request. Local behaviour is
+    // unchanged — the file is still written whenever it can be.
+    console.warn("[store] cannot persist data/db.json, using in-memory demo DB:", (err as Error).message);
+  }
 }
 
 export function getToken(db: Db, id: string) {
