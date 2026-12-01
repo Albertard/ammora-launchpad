@@ -1,0 +1,211 @@
+{
+  "generatedAt": "2026-11-30",
+  "mode": "DEMO",
+  "note": "Each page maps to a real route file. Browser outcomes are filled after the local verification run; see STATUS.md.",
+  "pages": [
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/page.tsx",
+      "id": "home",
+      "route": "/",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/launches/page.tsx",
+      "id": "explore",
+      "route": "/launches",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/watchlist/page.tsx",
+      "id": "watchlist",
+      "route": "/watchlist",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/launch/[chainId]/[token]/page.tsx",
+      "id": "token",
+      "route": "/launch/[chainId]/[token]",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/create/page.tsx",
+      "id": "create",
+      "route": "/create",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/create/result/[chainId]/[hash]/page.tsx",
+      "id": "create-result",
+      "route": "/create/result/[chainId]/[hash]",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/profile/[chainId]/[address]/page.tsx",
+      "id": "profile",
+      "route": "/profile/[chainId]/[address]",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/portfolio/page.tsx",
+      "id": "portfolio",
+      "route": "/portfolio",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/activity/page.tsx",
+      "id": "activity",
+      "route": "/activity",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/creator/page.tsx",
+      "id": "creator",
+      "route": "/creator",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/creator/[chainId]/[token]/page.tsx",
+      "id": "creator-launch",
+      "route": "/creator/[chainId]/[token]",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/revenue/page.tsx",
+      "id": "revenue",
+      "route": "/revenue",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/vesting/page.tsx",
+      "id": "vesting",
+      "route": "/vesting",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/vesting/[chainId]/[lock]/page.tsx",
+      "id": "vesting-lock",
+      "route": "/vesting/[chainId]/[lock]",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/liquidity/page.tsx",
+      "id": "liquidity",
+      "route": "/liquidity",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/liquidity/[chainId]/[model]/[positionKey]/page.tsx",
+      "id": "liquidity-position",
+      "route": "/liquidity/[chainId]/[model]/[positionKey]",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/earn/page.tsx",
+      "id": "earn",
+      "route": "/earn",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/earn/[module]/[chainId]/[contract]/page.tsx",
+      "id": "earn-module",
+      "route": "/earn/[module]/[chainId]/[contract]",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/transactions/[chainId]/[hash]/page.tsx",
+      "id": "transaction",
+      "route": "/transactions/[chainId]/[hash]",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/settings/page.tsx",
+      "id": "settings",
+      "route": "/settings",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/get-started/page.tsx",
+      "id": "getting-started",
+      "route": "/get-started",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/help/page.tsx",
+      "id": "help",
+      "route": "/help",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/terms/page.tsx",
+      "id": "terms",
+      "route": "/terms",
+      "state": "implemented (draft text)"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/privacy/page.tsx",
+      "id": "privacy",
+      "route": "/privacy",
+      "state": "implemented (draft text)"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/operator/page.tsx",
+      "id": "operator",
+      "route": "/operator",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/terminal/page.tsx",
+      "id": "terminal",
+      "route": "/terminal",
+      "state": "implemented"
+    },
+    {
+      "browser": "verified 2026-11-30 via curl: HTTP 200 + correct H1 (server-rendered HTML)",
+      "file": "src/app/rewards/page.tsx",
+      "id": "rewards",
+      "route": "/rewards",
+      "state": "implemented (no program configured)"
+    }
+  ],
+  "verification": {
+    "method": "curl against the running local dev server (http://localhost:3000)",
+    "date": "2026-11-30",
+    "routesChecked": 27,
+    "allHttp200": true,
+    "functionalTests": {
+      "quote buy 0.1 WETH EMBR": "ok \u2014 152.601156 EMBR out, fee 0.001 WETH, impact 23.57%",
+      "demo trade buy 0.05 WETH EMBR": "ok \u2014 receipt demo-1796057682534, curve reserve 0.42 -> 0.4695 WETH",
+      "create with Config #6": "blocked \u2014 HTTP 409 with exact reason + configHash",
+      "create with Config #5": "ok \u2014 DEMO launch TestMint created, result page 200",
+      "draft save / draft Config #6": "ok / blocked 409",
+      "health": "ok \u2014 DEMO, 12 tokens, registry 0x6d043014972b87406C4757a5f2d655A24e0b0aF9"
+    },
+    "note": "Test artifacts (TestMint token, EMBR test trade, Drafty draft) were removed by restoring data/db.json from data/seed.json after the tests. DB is pristine (12 tokens)."
+  }
+}
